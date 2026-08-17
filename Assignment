@@ -1,0 +1,41 @@
+## Front end Development
+### Tatum Tech Graduate Trainee: Adebayo Toheeb Adekunle
+#### Assignment Questions 
+- Is <!doctype html> an element or a declaration
+    - `Yes, It is a declaration because it has no opening/closing ta pair, no content and doesn't appear in the Document Object Model (DOM) as a node you can style or manipulate with regular HTML/CSS. It is an oinstruction to the browser telling it which "mode" to render the page in specifically`.
+- Versions of HTML before HTML 5
+    - `HTML 1.0`
+    - `HTML 2.0`
+    - `HTML 3.2`
+    - `HTML 4.0`
+    - `HTML 4.01`
+    - `XHTML 1.0`
+    - `XHTML 1.1`
+    - `HTML 5`
+- Meaning of Span?
+    - `The HTML <span> tag is a generic inline container used to mark up or group a specific part of a text or document`
+- Find out other sematic elements and if they have non semantic elements  
+
+| Sematic elements | Opposite Non sematic element |
+|:----------:|:----------:| 
+| em (Emphasize) | i |  
+| strong (bold)  | b | 
+| ins (Insert) | u | 
+| del (delete) | s |
+| nav (navigation) | |
+| main () | |
+| section () | |
+| articles () | |
+| aside () | |
+| footer () | |
+| small (smaller font) | span + CSS |
+| hr (Header) | div + border CSS |
+| q (inline quotation) | span + CSS |
+| abbr (Abbreviation/ acronym) | span title="..." |
+| sub/sup (subscript/ superscript) | span + CSS |
+| code (code fragment) | span class="code"|
+| dfn (defined) | span |
+| address (addresss/ information) | div/p |
+|var (variable) | span (italic) |
+
+
